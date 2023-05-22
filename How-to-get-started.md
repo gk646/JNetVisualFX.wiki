@@ -43,7 +43,7 @@ Feel free to experiment around there's a lot of small commands to explore.
 
 
 ### Excercises
-[https://github.com/gk646/JNetVisualFX/wiki/Exercises](Get started with your first exercise!)
+[Get started with your first exercise!](https://github.com/gk646/JNetVisualFX/wiki/Exercises)
 
 
 ##
