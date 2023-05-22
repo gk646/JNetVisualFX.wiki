@@ -1,2 +1,6 @@
+* [What is JNetVisualFX](https://github.com/gk646/JNetVisualFX/wiki/How-to-get-started#jnetvisualfx)
+
+
 * [How to get started](https://github.com/gk646/JNetVisualFX/wiki/How-to-get-started)
-   * [What is JNetVisualFX](https://github.com/gk646/JNetVisualFX/wiki/How-to-get-started#jnetvisualfx)
+   * [The terminal](https://github.com/gk646/JNetVisualFX/wiki/How-to-get-started#terminal)
+   * [Working with data](https://github.com/gk646/JNetVisualFX/wiki/Working-with-data#creating-your-own-arrays)
