@@ -1,4 +1,4 @@
-* [**What is JNetVisualFX**](https://github.com/gk646/JNetVisualFX/wiki/)
+[**What is JNetVisualFX**](https://github.com/gk646/JNetVisualFX/wiki/)
 
 ***
 
