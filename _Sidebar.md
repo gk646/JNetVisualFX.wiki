@@ -1,5 +1,6 @@
 * [**What is JNetVisualFX**](https://github.com/gk646/JNetVisualFX/wiki/)
 
+***
 
 * [**How to get started**](https://github.com/gk646/JNetVisualFX/wiki/How-to-get-started)
    * [**The terminal**](https://github.com/gk646/JNetVisualFX/wiki/Terminal---How-to)
