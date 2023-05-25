@@ -28,7 +28,6 @@ With this command you can create one- and two-dimensional lists.
 Created lists are automatically stored under the given name. To update a list use the same `list` command with the same name:
 `list input [6,5,4]`
 
-To quickly edit created lists use:  
- `listget <listname>`  
+To quickly edit created lists use: `listget <listname>`  
 This will place the correct update command in your command line, all you need to do it edit the array and press `ENTER`.
 
