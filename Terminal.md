@@ -17,3 +17,8 @@ There are several namespaces that offer completion for subcategories:
 -`set ` shows all settable properties
 -`new ` shows all creatable objects
 -`getStat` shows all retrievable stats
+
+
+### Misc features
+
+You can increase the fontsize with: `CTRL + "+"` and decrease it with `CTRL + "-"`.
