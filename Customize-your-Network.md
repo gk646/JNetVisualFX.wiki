@@ -5,6 +5,9 @@ Here is brief summary of each:
 
 #### Sigmoid 
 
-Output: Between 0 and 1
+Squishes any value between -infinity and +infinity between 0 and 1.
+
+`1 / (1 + Math.exp(-x))`
 
 #### ReLu
+
