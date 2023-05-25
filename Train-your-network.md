@@ -1,7 +1,21 @@
-#### Use custom lists to train your network
+**All commands related to network functions have the prefix `jnet_`**  
+After you know how to create and handle lists and create a Network it comes to training it.  
 
-To train you network you simply call `train(<input-name>,<output-name>, <repetitions>)`  
-_Note that both `<input-name>` and the listget syntax `$<list-name>` can be used here for simplicity sake.
-`<repetition>` values above 50,000 can take a few seconds and most problems dont require more than 1000._  
 
-This will then perform the training of your network and periodically display information about the training process in the log.
+### Default training
+
+Per default the training is slowed down a lot to see the model in action.  
+This can be changed using `set delayTimeStep <value in millisecond>` (50 default)  
+
+
+To train you network you simply call `jnet_train(<input-list>,<output-list>, <repetitions>)` 
+<br>  
+**Note that you dont use the `$`-operator as only lists are accepted here!**  
+**The input and output lists have to be of the same length and also match the network input- and output-size respectively!**  
+<br>
+Once a  training is running you cant start another one. Use `jnet_fastforward` to quickly finish the training.  
+Just look at the visual model to see the size of the first and last layer.  
+`<repetition>` values above 50,000 can take a few seconds and most problems dont require more than 1000.
+
+
+Each repetition you will see the average error calculated after the loss function in the log.
