@@ -9,7 +9,15 @@ Downlaod the v.x.x.x-LINUX.jar and run it. **You will need a basic Java Runtime 
 ### How to get started:
 
 Upon starting, you won't have a built network yet. For building your first Network you need a NetBuilder, which is a reusable building block for your network.    
-Create a new NetBuilder with `new NetBuilder((4,4,4),sigmoid)`, the first argument being a list of numbers representing the neuronCount each layer. Second is a activationFunction.
+One of the most essential commands for creating a network is: `new NetBuilder(<[array]>,<activationFunction>)`  
+This creates a NetBuilder, a reusable instance you can - in contrast to the Network - change anytime.   
+The list argument has to have brackets: "[]". Numbers are separated by commas: ",". 
+For more information look at [the page about lists.](https://github.com/gk646/JNetVisualFX/wiki/Working-with-data#creating-your-own-arrays)
+
+For a list of activation functions type `man activationFunction` - yes you can autocomplete that.Can be both lower and upper case. 
+
+Note that you can only specify those two arguments 
+, the first argument being a list of numbers representing the neuronCount each layer. Second is a activationFunction.
 You can customize your NetBuilder with further commands to your liking.  
 When you have your desired NetBuilder call `new Network` to create a new Network with your NetBuilder.  
 Voilà, you made your first Network now you can play around with it!
