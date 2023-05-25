@@ -19,3 +19,9 @@ Just look at the visual model to see the size of the first and last layer.
 
 
 Each repetition you will see the average error calculated after the loss function in the log.
+
+### Graphical Output
+
+The network is drawn as circles for the neurons and the weights connecting them as lines.   
+In the forward pass the lines are **RED**.  
+In the backpropagation the lines will be **BLUE**.   
