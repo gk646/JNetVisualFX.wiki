@@ -6,8 +6,11 @@ Comma separated numbers enclosed on both sides with brackets.
 
 Lists or arrays are a essential part of JNetVisualFX! Good thing its pretty straight forwars on how to use them:  
 
+You can quickly print a list by using the `$` operator and the list name: `$input`in the command line.  
+This will print the list.
+
 ### Creating your own arrays
-To create a new list use: `list <listname> <[array]>`.  
+To create a new list use: `list <listname> <[array]>` - `list input [4,5,6]`
 The name is a essential part as this is how the list is stored and retrieve later on.
 With this command you can create one- and two-dimensional lists.  
 
@@ -22,8 +25,6 @@ With this command you can create one- and two-dimensional lists.
 
 #### Retrieving and updating a list  
 
-In JNetVisualFX you can easily create your own data arrays with a name and they will automaticall be stored for you.
-To create your first array use the command: `list <name> <array declaration>`.
-This will store the given list under that name. If there are any errors during creating you will see that in the Log and terminal as error.
+Created lists are automatically stored under the given name. To update a list use the same `list` command with the same name:
+`list input [6,5,4]`
 
-To retrieve it simple use `$<list-name>`.
