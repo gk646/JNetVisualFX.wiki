@@ -3,7 +3,7 @@
 After you typed a viable command it will be saved in the command history. You can scroll through it with the arrow keys: `UP` and `DOWN`.   
 This is very helpful to quickly retrieve used commands.
 
-#### Copy & Past
+#### Copy & Paste
 
 When you focuses the JNetVisualFX window you can `CTRL+V` (and others) to paste text into the terminal.  
 You currently **cannot** copy text out of the terminal however.  
