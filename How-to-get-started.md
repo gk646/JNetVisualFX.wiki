@@ -12,7 +12,7 @@ For more information look at [the page about lists.](https://github.com/gk646/JN
 
 For a list of activation functions type `man ActivationFunction` - yes you can autocomplete that.Can be both lower and upper case. 
 
-Note that you can only specify those two arguments. All other customizable variable will be initialized to default values:  
+Note that you can only specify those two arguments. All other customizable variables have to be changed later on and will be initialized to default values:  
 - Loss Function: Mean Loss
 - Initial weights: Random value between `-0.2f, 0.2f`
 - Initial neuron bias: Random value between `-0.2f, 0.2f`
