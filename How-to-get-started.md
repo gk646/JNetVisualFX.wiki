@@ -10,7 +10,7 @@ The list argument has to have brackets: "`[]`". Numbers are separated by commas:
 Also accepts a saved list as first argument with `$<listname>`. Will automatically use the first row of a two-dimensional array.  
 For more information look at [the page about lists.](https://github.com/gk646/JNetVisualFX/wiki/Working-with-data#creating-your-own-arrays)
 
-For a list of activation functions type `man activationFunction` - yes you can autocomplete that.Can be both lower and upper case. 
+For a list of activation functions type `man ActivationFunction` - yes you can autocomplete that.Can be both lower and upper case. 
 
 Note that you can only specify those two arguments. All other customizable variable will be initialized to default values:  
 - Loss Function: Mean Loss
