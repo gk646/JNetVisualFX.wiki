@@ -5,7 +5,7 @@ After you know how to create and handle lists and create a Network it comes to t
 ### Default training
 
 Per default the training is slowed down a lot to see the model in action.  
-This can be changed using `set delayTimeStep <value in millisecond>` (50 default)  
+This can be changed using `set trainDelay <value in millisecond>` (64 default)  
 
 
 To train you network you simply call `jnet_train(<input-list>,<output-list>, <repetitions>)` 
