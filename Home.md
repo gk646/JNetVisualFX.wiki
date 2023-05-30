@@ -12,4 +12,4 @@ I really enjoyed this project, i think it turned out quite fun and I definitely 
 
 
 ### *Disclaimer*
-Iam in no way a expert on machine learning or neural networks. All information provided or gained through using JNetVisualFX is not guaranteed to be right nor do i guarantee it. I try to do my best to make a interesting application and learn about these topics myself by implementing them.
+ Iam in no way an expert on machine learning or neural networks. I do not guarantee that all information provided or gained through using JNetVisualFX is right. I made this application to learn about these topics myself by implementing them.
