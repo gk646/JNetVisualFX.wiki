@@ -12,16 +12,17 @@ To train you network you simply call `jnet_train(<input-list>,<output-list>, <re
 So `jnet_train(input,output, 10)` if you previously configured both a input and output list.
 <br>  
 **Note that you dont use the `$`-operator as only lists are accepted here!**  
-**The input and output lists have to be of the same length and also match the network input- and output-size respectively!** 
-So if the network has size 2,2,1 your there are 2 possible combinations:
-When you only have 1 training pair:
-input: [x,x]
-output: [x] 
-When you have multiple pairs:
-input: [[x,x],[x,x]]
-output: [[x],[x]]
+**The input and output lists have to be of the same length and also match the network input- and output-size respectively!**   
+
+So if the network has size `[2,2,1]` there are 2 possible combinations:  
+**1 training pair per list:**  
+input: `[x,x]`  
+output: `[x]`   
+**multiple pairs:**  
+input: `[[x,x],[x,x]]`  
+output: `[[x],[x]]`  
 <br>
-Once a  training is running you cant start another one. Use `jnet_fastforward` to quickly finish the training.  
+Once a training is running you cant start another one. Use `jnet_fastforward` to quickly finish the training.  
 Just look at the visual model to see the size of the first and last layer.  
 `<repetition>` values above 50,000 can take a few seconds and most problems dont require more than 1000.
 
