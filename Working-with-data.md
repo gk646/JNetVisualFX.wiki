@@ -4,7 +4,7 @@ Lists are often used through out the program. The syntax is the same each time: 
 Comma separated numbers enclosed on both sides with brackets.  
 **Apart from the `list` command every given list has to be one dimensional** - so just a simple array.
 
-Lists or arrays are a essential part of JNetVisualFX! Good thing its pretty straight forwars on how to use them:  
+Lists or arrays are an essential part of JNetVisualFX! Good thing its pretty straight forwars on how to use them:  
 
 You can quickly print a list by using the `$` operator and the list name: `$input`in the command line.  
 This will print the list.
